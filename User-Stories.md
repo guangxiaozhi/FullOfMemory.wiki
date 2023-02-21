@@ -97,29 +97,3 @@
     * I can click "Delete" to permanently delete the answer I have posted.
       * So that when I don't want the answer to be publicly seen, I can easily remove it.
 
-
-## User profile
-
-### Viewing profile
-
-* As a logged in _or_ logged out user, I want to be able to view my own and other users' profile pages.
-  * When I'm on the `/users/:id` page:
-    * I can view the users' biography information, all the questions, and answers.
-
-### Updating profile
-
-* As a logged-in user, I want to be able to edit my user profile page by clicking an Edit button.
-  * When I'm on the `/user/:id` pages:
-    * I can click "Edit" to update my questions and answers information.
-      * So that I can keep my user profile page up to date.
-
-
-## Search/filters
-
-
-### Viewing Search/filter
-
-* As a logged in _or_ logged out user, I want to be able to narrow down my search results based on the filters applied.
-  * When I'm on the `/home` page:
-    * I can narrow down my search results by applying combined filters on title, tags, etc. The homepage will display the search results based on the conditions applied.
-      * So that I can quickly find the questions that best suits my need.
