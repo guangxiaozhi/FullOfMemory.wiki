@@ -6,14 +6,14 @@ FullOfMemory, is the clone of stackoverflow
 
 * Users can sign up, log in, and log out.
 * All users can view the list of questions on the home page.
-* Evey single questions shows its title, votes number, answers number, tags, brief discription, updated time.
+* Every single questions shows its title, votes number, answers number, tags, brief description, updated time.
 * All users can click on one question and redirect to the detail page of the question.
 * A search bar to search for question
 * Demo user button.
 
 ## 2. Single question Page
 
-* A summary of the question: tital, votes number, answers number, tags, detail discription.
+* A summary of the question: title, votes number, answers number, tags, detail description.
 * Question owner can edit question, and delete this question
 * Load all answers for current question.
 
@@ -22,7 +22,7 @@ FullOfMemory, is the clone of stackoverflow
 * display all answers on single question page.
 * users can create answer,
 * users can delete/update their own answer
-* when adding or delete answer, answer numver should be changed.
+* when adding or delete answer, answer number should be changed.
 
 
 ## 4. Search/filters
