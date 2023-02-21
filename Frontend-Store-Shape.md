@@ -23,13 +23,15 @@ store = {
       answerId: {
         answerData,
         User: {
-            userData,
+          userData,
         },
       },
     },
 
     userProfile:{
-
+      user:{
+        userData,
+      }
       questions:{
         [questionId]: {
             questionData,
